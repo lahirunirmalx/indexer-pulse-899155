@@ -1,2 +1,3 @@
 # indexer-pulse-899155
-Personal sandbox
+
+Experimental module — not yet stable.
